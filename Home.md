@@ -6,7 +6,7 @@
 3. LCD light
 4. Button (Or two wires)
 5. Homebrew (https://brew.sh/)
-6. brew install cmake
+6. `brew install cmake`
 
 ## Set Up
 1. Follow the cMake instructions https://docs.espressif.com/projects/esp-idf/en/latest/get-started-cmake/index.html
