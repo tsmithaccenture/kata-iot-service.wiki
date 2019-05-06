@@ -2,6 +2,7 @@
 https://github.com/espressif/esp-idf/tree/master/examples/peripherals/ledc
 
 # Wi-Fi Example
+https://github.com/espressif/esp-idf/tree/master/examples/wifi/getting_started/station
 
 1. [CLion](https://www.jetbrains.com/clion/download)
 1. copy `~/esp/esp-if/examples/wifi/getting_started/station` to `~/esp/station`
