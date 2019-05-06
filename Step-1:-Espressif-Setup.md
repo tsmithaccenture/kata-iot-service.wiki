@@ -2,7 +2,7 @@
 
 ## Prerequisites
 1. ESP-WROVER-KIT
-2. Micro-USB w/ data transfer (A charge only cable will not work)
+2. Micro-USB w/ data transfer (**A charge only cable will not work**)
 3. LCD light
 4. Button (Or two wires)
 5. Homebrew (https://brew.sh/)
