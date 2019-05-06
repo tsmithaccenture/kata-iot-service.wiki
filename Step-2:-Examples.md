@@ -23,5 +23,12 @@ https://github.com/espressif/esp-idf/tree/master/examples/wifi/getting_started/s
 
 **Note: You should have an `~/esp/station/sdkconfig` and `~/esp/station/sdkconfig.old`**
 
+### Run WIFI Station Example
+1. cd `~/esp/station`
+1. run `idf.py build`
+1. rurn `idf.py flash`
+1. run `idf.py monitor`
+
+
 
 
