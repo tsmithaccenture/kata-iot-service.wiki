@@ -23,6 +23,7 @@ export PATH="$IDF_PATH/tools:$PATH"
 ```
 5. press `esc`
 6. type `:wq`
+
 **Note: Be sure to open a new bash window to pick up the new PATH variables.**
 
 ## Gotchas
