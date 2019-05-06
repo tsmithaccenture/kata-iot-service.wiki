@@ -1,3 +1,4 @@
 # Wi-Fi Example
 
-https://github.com/espressif/esp-idf
+## Prerequisites
+1. [CLion](https://www.jetbrains.com/clion/download)
