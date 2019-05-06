@@ -2,13 +2,13 @@
 https://github.com/espressif/esp-idf/tree/master/examples/peripherals/ledc
 
 # Wi-Fi Example
-https://github.com/espressif/esp-idf/tree/master/examples/wifi/getting_started/station
+https://github.com/espressif/esp-idf/tree/master/examples/wifi/scan
 
 1. [CLion](https://www.jetbrains.com/clion/download)
-1. copy `~/esp/esp-if/examples/wifi/getting_started/station` to `~/esp/station`
-1. open `~/esp/station` in CLion
+1. copy `~/esp/esp-if/examples/wifi/scan` to `~/esp/scan`
+1. open `~/esp/scan` in CLion
 1. open terminal
-1. cd `~/esp/station`
+1. cd `~/esp/scan`
 1. rung `idf.py menuconfig`
 1. select `Example Configuration`
 1. select `(myssid) WiFi SSID`
@@ -24,13 +24,21 @@ https://github.com/espressif/esp-idf/tree/master/examples/wifi/getting_started/s
 1. press `< Ok >`
 1. press `< Exit >` 3X
 
-**Note: You should have an `~/esp/station/sdkconfig` and `~/esp/station/sdkconfig.old`**
+**Note: You should have an `~/esp/scan/sdkconfig` and `~/esp/scan/sdkconfig.old`**
 
-### Run WIFI Station Example
-1. cd `~/esp/station`
+### Run WIFI Scan Example
+1. cd `~/esp/scan`
 1. run `idf.py build`
 1. run `idf.py flash`
 1. run `idf.py monitor`
+### Monitor Output
+```
+I (513) wifi: connected with [Your SSID], channel 1, bssid = 0c:9d:db:99:9f:99
+I (523) wifi: pm start, type: 1
+
+I (1163) tcpip_adapter: sta ip: 10.3.10.61, mask: 255.255.255.0, gw: 10.3.10.1
+I (1163) scan: got ip: 10.3.10.61
+```
 
 
 
