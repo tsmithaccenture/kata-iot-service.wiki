@@ -17,6 +17,9 @@ https://github.com/espressif/esp-idf/tree/master/examples/wifi/getting_started/s
 1. select `(mypassword) WiFi Password`
 1. replace `mypassword` with your Password
 1. select `< Ok >`
+1. select `fast scan weakest authmode (open) --->`
+1. select `wpa2`
+1. select `< Ok >`
 1. click `< Save >`
 1. press `< Ok >`
 1. press `< Exit >` 3X
