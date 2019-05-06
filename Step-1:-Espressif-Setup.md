@@ -1,4 +1,4 @@
-# IoT Kata
+# Espressif Setup
 
 ## Prerequisites
 1. ESP-WROVER-KIT
