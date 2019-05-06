@@ -23,3 +23,7 @@ export PATH="$IDF_PATH/tools:$PATH"
 ```
 5. press `esc`
 6. type `:wq`
+
+## Gotchas
+1. Skip [Step 7](https://docs.espressif.com/projects/esp-idf/en/latest/get-started-cmake/index.html#step-7-configure)
+2. For [Step 9](https://docs.espressif.com/projects/esp-idf/en/latest/get-started-cmake/index.html#step-9-flash-onto-the-device) leave off the port and baud (example: idf.py build)
