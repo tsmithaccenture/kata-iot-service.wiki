@@ -31,7 +31,7 @@ https://github.com/espressif/esp-idf/tree/master/examples/wifi/scan
 1. run `idf.py build`
 1. run `idf.py flash`
 1. run `idf.py monitor`
-### Monitor Output
+### Sample Monitor Output
 ```
 I (513) wifi: connected with [Your SSID], channel 1, bssid = 0c:9d:db:99:9f:99
 I (523) wifi: pm start, type: 1
