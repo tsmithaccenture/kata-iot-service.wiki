@@ -4,12 +4,14 @@ https://github.com/espressif/esp-idf/tree/master/examples/peripherals/ledc
 # Wi-Fi Example
 https://github.com/espressif/esp-idf/tree/master/examples/wifi/scan
 
+### Setup Project
 1. [CLion](https://www.jetbrains.com/clion/download)
 1. copy `~/esp/esp-if/examples/wifi/scan` to `~/esp/scan`
 1. open `~/esp/scan` in CLion
 1. open terminal
 1. cd `~/esp/scan`
-1. rung `idf.py menuconfig`
+### WIFI Config Setup
+1. run `idf.py menuconfig`
 1. select `Example Configuration`
 1. select `(myssid) WiFi SSID`
 1. replace `myssid` with your SSID
