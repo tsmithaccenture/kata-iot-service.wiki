@@ -20,6 +20,7 @@ https://github.com/espressif/esp-idf/tree/master/examples/wifi/getting_started/s
 1. click `< Save >`
 1. press `< Ok >`
 1. press `< Exit >` 3X
+
 **Note: You should have an `~/esp/station/sdkconfig` and `~/esp/station/sdkconfig.old`**
 
 
