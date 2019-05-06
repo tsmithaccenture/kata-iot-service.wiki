@@ -23,6 +23,7 @@ export PATH="$IDF_PATH/tools:$PATH"
 ```
 5. press `esc`
 6. type `:wq`
+7. ** Note: Be sure to open a new bash window to pick up the new PATH variables. **
 
 ## Gotchas
 1. Skip [Step 7](https://docs.espressif.com/projects/esp-idf/en/latest/get-started-cmake/index.html#step-7-configure)
