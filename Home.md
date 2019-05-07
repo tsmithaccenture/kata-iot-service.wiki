@@ -8,6 +8,7 @@
 5. [Switch Demo](https://drive.google.com/open?id=1ELv0QiBi-E1uq-Abucf57Uj9qnIUDh9K)
 6. [API Call Demo](https://drive.google.com/open?id=1xXRyMhcExDihauZwCpPEMwk_Wkh5x7a4)
 7. [API Call Code Demo](https://drive.google.com/open?id=1PchJTL8UsuzvkExzN7N-bXXO_Klgt9wQ)
+8. [Hardware Wiring](https://drive.google.com/open?id=1GG9YGyltWu7aCFd4utwxXG_wOlfrWbK0)
 
 ## Iteration Zero
 1. [Setup Espressif](https://github.com/tsmithaccenture/kata-iot-service/wiki/Step-1:-Espressif-Setup)
