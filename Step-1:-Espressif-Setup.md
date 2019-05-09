@@ -13,7 +13,7 @@
 
 ## Mac Environment Variables Setup
 1. open terminal
-2. type `vim ~/.bash_profile`
+2. type `vim ~/.bash_profile` (use 'vim ~/.zprofile' if using zsh)
 3. type `i` to insert
 4. paste the following
 ```
